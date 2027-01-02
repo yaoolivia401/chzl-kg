@@ -1,0 +1,125 @@
+{
+  "schema_version": "yizi_predict_v1",
+  "data_date": "20261231",
+  "next_day": "20270104",
+  "generated_at": "2026-12-31T22:00:46+08:00",
+  "n_total": 77,
+  "n_candidates": 6,
+  "candidates": [
+    {
+      "ts_code": "002912.SZ",
+      "name": "中新赛克",
+      "industry": "计算机设",
+      "theme": "车联网(车路协同)、财税数字化、职业教育",
+      "limit_times": 3,
+      "fd_amount_yi": 2.82,
+      "pct_chg": 9.99,
+      "first_time": "92500",
+      "open_times": 0,
+      "float_mv_yi": 50.7,
+      "prob_yizi": 32.7,
+      "prob_up": 43.6,
+      "rank": "重点关注",
+      "evidence": [
+        "连板=3 (一字率28%)",
+        "封单=2.8亿 (一字率26%)"
+      ]
+    },
+    {
+      "ts_code": "003029.SZ",
+      "name": "吉大正元",
+      "industry": "软件开发",
+      "theme": "量子科技、车路云一体化、跨境支付(CIPS)",
+      "limit_times": 3,
+      "fd_amount_yi": 0.74,
+      "pct_chg": 10.01,
+      "first_time": "93218",
+      "open_times": 1,
+      "float_mv_yi": 55.2,
+      "prob_yizi": 28.3,
+      "prob_up": 38.0,
+      "rank": "重点关注",
+      "evidence": [
+        "连板=3 (一字率28%)",
+        "封单=0.7亿 (一字率12%)"
+      ]
+    },
+    {
+      "ts_code": "605255.SH",
+      "name": "天普股份",
+      "industry": "汽车零部件",
+      "theme": "长安汽车概念、股权转让(并购重组)、燃料电池",
+      "limit_times": 3,
+      "fd_amount_yi": 0.01,
+      "pct_chg": 10.0,
+      "first_time": "141914",
+      "open_times": 8,
+      "float_mv_yi": 44.0,
+      "prob_yizi": 28.3,
+      "prob_up": 38.0,
+      "rank": "重点关注",
+      "evidence": [
+        "连板=3 (一字率28%)",
+        "封单=0.0亿 (一字率12%)"
+      ]
+    },
+    {
+      "ts_code": "000938.SZ",
+      "name": "紫光股份",
+      "industry": "IT服务Ⅱ",
+      "theme": "硅光技术概念、中证A50成分股",
+      "limit_times": 1,
+      "fd_amount_yi": 5.14,
+      "pct_chg": 10.02,
+      "first_time": "94206",
+      "open_times": 0,
+      "float_mv_yi": 798.0,
+      "prob_yizi": 15.3,
+      "prob_up": 27.4,
+      "rank": "观察",
+      "evidence": [
+        "连板=1 (一字率7%)",
+        "封单=5.1亿 (一字率32%)"
+      ]
+    },
+    {
+      "ts_code": "300017.SZ",
+      "name": "网宿科技",
+      "industry": "IT服务Ⅱ",
+      "theme": "MCP概念",
+      "limit_times": 1,
+      "fd_amount_yi": 3.96,
+      "pct_chg": 19.99,
+      "first_time": "140727",
+      "open_times": 0,
+      "float_mv_yi": 578.2,
+      "prob_yizi": 15.3,
+      "prob_up": 27.4,
+      "rank": "观察",
+      "evidence": [
+        "连板=1 (一字率7%)",
+        "封单=4.0亿 (一字率32%)"
+      ]
+    },
+    {
+      "ts_code": "601360.SH",
+      "name": "三六零",
+      "industry": "软件开发",
+      "theme": "乙游概念",
+      "limit_times": 1,
+      "fd_amount_yi": 4.24,
+      "pct_chg": 9.96,
+      "first_time": "95508",
+      "open_times": 0,
+      "float_mv_yi": 772.8,
+      "prob_yizi": 15.3,
+      "prob_up": 27.4,
+      "rank": "观察",
+      "evidence": [
+        "连板=1 (一字率7%)",
+        "封单=4.2亿 (一字率32%)"
+      ]
+    }
+  ],
+  "summary": "T-1 涨停77只，筛出 6 只次日一字候选。因子: 连板数+封单额（回测一字率 7%-32%）。3连板+封单≥1.5亿 = 一字率~35%，可重点排隔夜单；T字板归一字处理。"
+}

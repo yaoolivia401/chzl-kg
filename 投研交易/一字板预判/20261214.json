@@ -1,0 +1,144 @@
+{
+  "schema_version": "yizi_predict_v1",
+  "data_date": "20261214",
+  "next_day": "20261215",
+  "generated_at": "2026-12-14T22:00:55+08:00",
+  "n_total": 50,
+  "n_candidates": 7,
+  "candidates": [
+    {
+      "ts_code": "600797.SH",
+      "name": "浙大网新",
+      "industry": "IT服务Ⅱ",
+      "theme": "时空大数据、摩尔线程概念、AI低代码概念",
+      "limit_times": 3,
+      "fd_amount_yi": 8.96,
+      "pct_chg": 9.96,
+      "first_time": "92500",
+      "open_times": 0,
+      "float_mv_yi": 91.9,
+      "prob_yizi": 36.0,
+      "prob_up": 43.6,
+      "rank": "重点关注",
+      "evidence": [
+        "连板=3 (一字率28%)",
+        "封单=9.0亿 (一字率32%)"
+      ]
+    },
+    {
+      "ts_code": "603191.SH",
+      "name": "望变电气",
+      "industry": "电网设备",
+      "theme": "特钢概念",
+      "limit_times": 3,
+      "fd_amount_yi": 0.38,
+      "pct_chg": 10.0,
+      "first_time": "94909",
+      "open_times": 1,
+      "float_mv_yi": 44.6,
+      "prob_yizi": 28.3,
+      "prob_up": 38.0,
+      "rank": "重点关注",
+      "evidence": [
+        "连板=3 (一字率28%)",
+        "封单=0.4亿 (一字率12%)"
+      ]
+    },
+    {
+      "ts_code": "605179.SH",
+      "name": "一鸣食品",
+      "industry": "饮料乳品",
+      "theme": "长三角一体化、犒赏经济、沪股通",
+      "limit_times": 3,
+      "fd_amount_yi": 0.11,
+      "pct_chg": 10.0,
+      "first_time": "93932",
+      "open_times": 2,
+      "float_mv_yi": 104.6,
+      "prob_yizi": 28.3,
+      "prob_up": 38.0,
+      "rank": "重点关注",
+      "evidence": [
+        "连板=3 (一字率28%)",
+        "封单=0.1亿 (一字率12%)"
+      ]
+    },
+    {
+      "ts_code": "001230.SZ",
+      "name": "劲旅环境",
+      "industry": "环境治理",
+      "theme": "",
+      "limit_times": 2,
+      "fd_amount_yi": 3.25,
+      "pct_chg": 9.97,
+      "first_time": "93221",
+      "open_times": 2,
+      "float_mv_yi": 17.9,
+      "prob_yizi": 19.0,
+      "prob_up": 39.6,
+      "rank": "观察",
+      "evidence": [
+        "连板=2 (一字率13%)",
+        "封单=3.2亿 (一字率32%)"
+      ]
+    },
+    {
+      "ts_code": "002432.SZ",
+      "name": "九安医疗",
+      "industry": "医疗器械",
+      "theme": "银发经济、跨境电商、血氧仪",
+      "limit_times": 2,
+      "fd_amount_yi": 4.01,
+      "pct_chg": 10.0,
+      "first_time": "92500",
+      "open_times": 0,
+      "float_mv_yi": 281.8,
+      "prob_yizi": 19.0,
+      "prob_up": 39.6,
+      "rank": "观察",
+      "evidence": [
+        "连板=2 (一字率13%)",
+        "封单=4.0亿 (一字率32%)"
+      ]
+    },
+    {
+      "ts_code": "600396.SH",
+      "name": "华电辽能",
+      "industry": "电力",
+      "theme": "超超临界发电、碳交易、电力",
+      "limit_times": 2,
+      "fd_amount_yi": 3.14,
+      "pct_chg": 9.99,
+      "first_time": "94632",
+      "open_times": 0,
+      "float_mv_yi": 149.2,
+      "prob_yizi": 19.0,
+      "prob_up": 39.6,
+      "rank": "观察",
+      "evidence": [
+        "连板=2 (一字率13%)",
+        "封单=3.1亿 (一字率32%)"
+      ]
+    },
+    {
+      "ts_code": "600126.SH",
+      "name": "杭钢股份",
+      "industry": "普钢",
+      "theme": "特钢概念、汽车拆解概念、反内卷概念",
+      "limit_times": 2,
+      "fd_amount_yi": 2.45,
+      "pct_chg": 9.97,
+      "first_time": "92500",
+      "open_times": 0,
+      "float_mv_yi": 219.9,
+      "prob_yizi": 15.8,
+      "prob_up": 39.6,
+      "rank": "观察",
+      "evidence": [
+        "连板=2 (一字率13%)",
+        "封单=2.5亿 (一字率26%)"
+      ]
+    }
+  ],
+  "summary": "T-1 涨停50只，筛出 7 只次日一字候选。因子: 连板数+封单额（回测一字率 7%-32%）。3连板+封单≥1.5亿 = 一字率~35%，可重点排隔夜单；T字板归一字处理。"
+}

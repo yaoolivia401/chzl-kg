@@ -1,0 +1,68 @@
+{
+  "schema_version": "yizi_predict_v1",
+  "data_date": "20261217",
+  "next_day": "20261218",
+  "generated_at": "2026-12-17T22:00:53+08:00",
+  "n_total": 48,
+  "n_candidates": 3,
+  "candidates": [
+    {
+      "ts_code": "600877.SH",
+      "name": "电科芯片",
+      "industry": "半导体",
+      "theme": "",
+      "limit_times": 3,
+      "fd_amount_yi": 1.41,
+      "pct_chg": 10.04,
+      "first_time": "92501",
+      "open_times": 1,
+      "float_mv_yi": 162.2,
+      "prob_yizi": 28.3,
+      "prob_up": 38.0,
+      "rank": "重点关注",
+      "evidence": [
+        "连板=3 (一字率28%)",
+        "封单=1.4亿 (一字率19%)"
+      ]
+    },
+    {
+      "ts_code": "600376.SH",
+      "name": "首开股份",
+      "industry": "房地产开发",
+      "theme": "租售同权、宇树机器人、冰雪产业",
+      "limit_times": 4,
+      "fd_amount_yi": 1.16,
+      "pct_chg": 10.09,
+      "first_time": "92501",
+      "open_times": 2,
+      "float_mv_yi": 90.0,
+      "prob_yizi": 21.7,
+      "prob_up": 38.1,
+      "rank": "关注",
+      "evidence": [
+        "连板=4 (一字率22%)",
+        "封单=1.2亿 (一字率19%)"
+      ]
+    },
+    {
+      "ts_code": "601777.SH",
+      "name": "千里科技",
+      "industry": "乘用车",
+      "theme": "",
+      "limit_times": 2,
+      "fd_amount_yi": 2.26,
+      "pct_chg": 10.03,
+      "first_time": "92500",
+      "open_times": 0,
+      "float_mv_yi": 337.3,
+      "prob_yizi": 15.8,
+      "prob_up": 39.6,
+      "rank": "观察",
+      "evidence": [
+        "连板=2 (一字率13%)",
+        "封单=2.3亿 (一字率26%)"
+      ]
+    }
+  ],
+  "summary": "T-1 涨停48只，筛出 3 只次日一字候选。因子: 连板数+封单额（回测一字率 7%-32%）。3连板+封单≥1.5亿 = 一字率~35%，可重点排隔夜单；T字板归一字处理。"
+}

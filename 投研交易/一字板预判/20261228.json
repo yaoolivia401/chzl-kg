@@ -1,0 +1,49 @@
+{
+  "schema_version": "yizi_predict_v1",
+  "data_date": "20261228",
+  "next_day": "20261229",
+  "generated_at": "2026-12-28T22:00:28+08:00",
+  "n_total": 44,
+  "n_candidates": 2,
+  "candidates": [
+    {
+      "ts_code": "002212.SZ",
+      "name": "天融信",
+      "industry": "软件开发",
+      "theme": "跨境支付(CIPS)、财税数字化、数据确权",
+      "limit_times": 3,
+      "fd_amount_yi": 2.36,
+      "pct_chg": 10.04,
+      "first_time": "92500",
+      "open_times": 3,
+      "float_mv_yi": 108.8,
+      "prob_yizi": 32.7,
+      "prob_up": 43.6,
+      "rank": "重点关注",
+      "evidence": [
+        "连板=3 (一字率28%)",
+        "封单=2.4亿 (一字率26%)"
+      ]
+    },
+    {
+      "ts_code": "600120.SH",
+      "name": "浙江东方",
+      "industry": "多元金融",
+      "theme": "信托概念",
+      "limit_times": 2,
+      "fd_amount_yi": 2.12,
+      "pct_chg": 10.06,
+      "first_time": "93005",
+      "open_times": 0,
+      "float_mv_yi": 179.3,
+      "prob_yizi": 15.8,
+      "prob_up": 39.6,
+      "rank": "观察",
+      "evidence": [
+        "连板=2 (一字率13%)",
+        "封单=2.1亿 (一字率26%)"
+      ]
+    }
+  ],
+  "summary": "T-1 涨停44只，筛出 2 只次日一字候选。因子: 连板数+封单额（回测一字率 7%-32%）。3连板+封单≥1.5亿 = 一字率~35%，可重点排隔夜单；T字板归一字处理。"
+}

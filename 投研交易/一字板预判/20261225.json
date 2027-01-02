@@ -1,0 +1,106 @@
+{
+  "schema_version": "yizi_predict_v1",
+  "data_date": "20261225",
+  "next_day": "20261228",
+  "generated_at": "2026-12-25T22:00:30+08:00",
+  "n_total": 24,
+  "n_candidates": 5,
+  "candidates": [
+    {
+      "ts_code": "002104.SZ",
+      "name": "恒宝股份",
+      "industry": "通信设备",
+      "theme": "西部陆海新通道、数字货币概念、大金融",
+      "limit_times": 3,
+      "fd_amount_yi": 1.57,
+      "pct_chg": 9.99,
+      "first_time": "92500",
+      "open_times": 2,
+      "float_mv_yi": 81.6,
+      "prob_yizi": 30.2,
+      "prob_up": 38.0,
+      "rank": "重点关注",
+      "evidence": [
+        "连板=3 (一字率28%)",
+        "封单=1.6亿 (一字率21%)"
+      ]
+    },
+    {
+      "ts_code": "002101.SZ",
+      "name": "广东鸿图",
+      "industry": "汽车零部件",
+      "theme": "",
+      "limit_times": 4,
+      "fd_amount_yi": 2.19,
+      "pct_chg": 10.01,
+      "first_time": "92500",
+      "open_times": 0,
+      "float_mv_yi": 70.6,
+      "prob_yizi": 28.8,
+      "prob_up": 43.7,
+      "rank": "重点关注",
+      "evidence": [
+        "连板=4 (一字率22%)",
+        "封单=2.2亿 (一字率26%)"
+      ]
+    },
+    {
+      "ts_code": "603221.SH",
+      "name": "爱丽家居",
+      "industry": "家居用品",
+      "theme": "人民币贬值受益",
+      "limit_times": 3,
+      "fd_amount_yi": 0.33,
+      "pct_chg": 10.02,
+      "first_time": "93533",
+      "open_times": 4,
+      "float_mv_yi": 45.5,
+      "prob_yizi": 28.3,
+      "prob_up": 38.0,
+      "rank": "重点关注",
+      "evidence": [
+        "连板=3 (一字率28%)",
+        "封单=0.3亿 (一字率12%)"
+      ]
+    },
+    {
+      "ts_code": "000985.SZ",
+      "name": "大庆华科",
+      "industry": "炼化及贸",
+      "theme": "",
+      "limit_times": 2,
+      "fd_amount_yi": 3.37,
+      "pct_chg": 10.02,
+      "first_time": "93000",
+      "open_times": 1,
+      "float_mv_yi": 24.0,
+      "prob_yizi": 19.0,
+      "prob_up": 39.6,
+      "rank": "观察",
+      "evidence": [
+        "连板=2 (一字率13%)",
+        "封单=3.4亿 (一字率32%)"
+      ]
+    },
+    {
+      "ts_code": "002212.SZ",
+      "name": "天融信",
+      "industry": "软件开发",
+      "theme": "跨境支付(CIPS)、财税数字化、数据确权",
+      "limit_times": 2,
+      "fd_amount_yi": 2.65,
+      "pct_chg": 10.0,
+      "first_time": "93015",
+      "open_times": 0,
+      "float_mv_yi": 98.8,
+      "prob_yizi": 15.8,
+      "prob_up": 39.6,
+      "rank": "观察",
+      "evidence": [
+        "连板=2 (一字率13%)",
+        "封单=2.7亿 (一字率26%)"
+      ]
+    }
+  ],
+  "summary": "T-1 涨停24只，筛出 5 只次日一字候选。因子: 连板数+封单额（回测一字率 7%-32%）。3连板+封单≥1.5亿 = 一字率~35%，可重点排隔夜单；T字板归一字处理。"
+}

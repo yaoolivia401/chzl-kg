@@ -1,0 +1,87 @@
+{
+  "schema_version": "yizi_predict_v1",
+  "data_date": "20261230",
+  "next_day": "20261231",
+  "generated_at": "2026-12-30T22:00:46+08:00",
+  "n_total": 41,
+  "n_candidates": 4,
+  "candidates": [
+    {
+      "ts_code": "600665.SH",
+      "name": "天地源",
+      "industry": "房地产开发",
+      "theme": "",
+      "limit_times": 3,
+      "fd_amount_yi": 0.32,
+      "pct_chg": 10.04,
+      "first_time": "92501",
+      "open_times": 0,
+      "float_mv_yi": 26.5,
+      "prob_yizi": 28.3,
+      "prob_up": 38.0,
+      "rank": "重点关注",
+      "evidence": [
+        "连板=3 (一字率28%)",
+        "封单=0.3亿 (一字率12%)"
+      ]
+    },
+    {
+      "ts_code": "000590.SZ",
+      "name": "古汉医药",
+      "industry": "中药Ⅱ",
+      "theme": "",
+      "limit_times": 2,
+      "fd_amount_yi": 2.76,
+      "pct_chg": 9.95,
+      "first_time": "93000",
+      "open_times": 0,
+      "float_mv_yi": 19.3,
+      "prob_yizi": 15.8,
+      "prob_up": 39.6,
+      "rank": "观察",
+      "evidence": [
+        "连板=2 (一字率13%)",
+        "封单=2.8亿 (一字率26%)"
+      ]
+    },
+    {
+      "ts_code": "002912.SZ",
+      "name": "中新赛克",
+      "industry": "计算机设",
+      "theme": "车联网(车路协同)、财税数字化、职业教育",
+      "limit_times": 2,
+      "fd_amount_yi": 2.97,
+      "pct_chg": 10.02,
+      "first_time": "92500",
+      "open_times": 0,
+      "float_mv_yi": 46.1,
+      "prob_yizi": 15.8,
+      "prob_up": 39.6,
+      "rank": "观察",
+      "evidence": [
+        "连板=2 (一字率13%)",
+        "封单=3.0亿 (一字率26%)"
+      ]
+    },
+    {
+      "ts_code": "300779.SZ",
+      "name": "惠城环保",
+      "industry": "环境治理",
+      "theme": "",
+      "limit_times": 2,
+      "fd_amount_yi": 2.49,
+      "pct_chg": 20.01,
+      "first_time": "93006",
+      "open_times": 1,
+      "float_mv_yi": 78.3,
+      "prob_yizi": 15.8,
+      "prob_up": 39.6,
+      "rank": "观察",
+      "evidence": [
+        "连板=2 (一字率13%)",
+        "封单=2.5亿 (一字率26%)"
+      ]
+    }
+  ],
+  "summary": "T-1 涨停41只，筛出 4 只次日一字候选。因子: 连板数+封单额（回测一字率 7%-32%）。3连板+封单≥1.5亿 = 一字率~35%，可重点排隔夜单；T字板归一字处理。"
+}

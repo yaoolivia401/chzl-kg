@@ -1,0 +1,68 @@
+{
+  "schema_version": "yizi_predict_v1",
+  "data_date": "20261224",
+  "next_day": "20261225",
+  "generated_at": "2026-12-24T22:00:25+08:00",
+  "n_total": 62,
+  "n_candidates": 3,
+  "candidates": [
+    {
+      "ts_code": "002101.SZ",
+      "name": "广东鸿图",
+      "industry": "汽车零部件",
+      "theme": "",
+      "limit_times": 3,
+      "fd_amount_yi": 1.69,
+      "pct_chg": 9.99,
+      "first_time": "93103",
+      "open_times": 1,
+      "float_mv_yi": 64.2,
+      "prob_yizi": 30.2,
+      "prob_up": 38.0,
+      "rank": "重点关注",
+      "evidence": [
+        "连板=3 (一字率28%)",
+        "封单=1.7亿 (一字率21%)"
+      ]
+    },
+    {
+      "ts_code": "002104.SZ",
+      "name": "恒宝股份",
+      "industry": "通信设备",
+      "theme": "西部陆海新通道、数字货币概念、大金融",
+      "limit_times": 2,
+      "fd_amount_yi": 3.11,
+      "pct_chg": 10.0,
+      "first_time": "92500",
+      "open_times": 0,
+      "float_mv_yi": 74.2,
+      "prob_yizi": 19.0,
+      "prob_up": 39.6,
+      "rank": "观察",
+      "evidence": [
+        "连板=2 (一字率13%)",
+        "封单=3.1亿 (一字率32%)"
+      ]
+    },
+    {
+      "ts_code": "002969.SZ",
+      "name": "嘉美包装",
+      "industry": "包装印刷",
+      "theme": "啤酒概念",
+      "limit_times": 2,
+      "fd_amount_yi": 3.21,
+      "pct_chg": 9.96,
+      "first_time": "92500",
+      "open_times": 0,
+      "float_mv_yi": 114.6,
+      "prob_yizi": 19.0,
+      "prob_up": 39.6,
+      "rank": "观察",
+      "evidence": [
+        "连板=2 (一字率13%)",
+        "封单=3.2亿 (一字率32%)"
+      ]
+    }
+  ],
+  "summary": "T-1 涨停62只，筛出 3 只次日一字候选。因子: 连板数+封单额（回测一字率 7%-32%）。3连板+封单≥1.5亿 = 一字率~35%，可重点排隔夜单；T字板归一字处理。"
+}

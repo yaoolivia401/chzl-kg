@@ -1,0 +1,125 @@
+{
+  "schema_version": "yizi_predict_v1",
+  "data_date": "20261221",
+  "next_day": "20261222",
+  "generated_at": "2026-12-21T22:00:58+08:00",
+  "n_total": 86,
+  "n_candidates": 6,
+  "candidates": [
+    {
+      "ts_code": "002583.SZ",
+      "name": "海能达",
+      "industry": "通信设备",
+      "theme": "甲骨文概念、星闪概念、俄乌冲突概念",
+      "limit_times": 3,
+      "fd_amount_yi": 5.95,
+      "pct_chg": 10.05,
+      "first_time": "92500",
+      "open_times": 0,
+      "float_mv_yi": 144.7,
+      "prob_yizi": 36.0,
+      "prob_up": 43.6,
+      "rank": "重点关注",
+      "evidence": [
+        "连板=3 (一字率28%)",
+        "封单=5.9亿 (一字率32%)"
+      ]
+    },
+    {
+      "ts_code": "002368.SZ",
+      "name": "太极股份",
+      "industry": "IT服务Ⅱ",
+      "theme": "跨境支付(CIPS)、DRG/DIP",
+      "limit_times": 3,
+      "fd_amount_yi": 1.87,
+      "pct_chg": 9.99,
+      "first_time": "93018",
+      "open_times": 0,
+      "float_mv_yi": 97.9,
+      "prob_yizi": 30.2,
+      "prob_up": 38.0,
+      "rank": "重点关注",
+      "evidence": [
+        "连板=3 (一字率28%)",
+        "封单=1.9亿 (一字率21%)"
+      ]
+    },
+    {
+      "ts_code": "000573.SZ",
+      "name": "粤宏远Ａ",
+      "industry": "房地产开发",
+      "theme": "金属铅、金属回收、广东自贸区",
+      "limit_times": 3,
+      "fd_amount_yi": 1.28,
+      "pct_chg": 10.06,
+      "first_time": "92500",
+      "open_times": 0,
+      "float_mv_yi": 35.3,
+      "prob_yizi": 28.3,
+      "prob_up": 38.0,
+      "rank": "重点关注",
+      "evidence": [
+        "连板=3 (一字率28%)",
+        "封单=1.3亿 (一字率19%)"
+      ]
+    },
+    {
+      "ts_code": "002724.SZ",
+      "name": "海洋王",
+      "industry": "照明设备",
+      "theme": "证金持股、粤港澳大湾区、核电",
+      "limit_times": 3,
+      "fd_amount_yi": 0.63,
+      "pct_chg": 10.01,
+      "first_time": "95824",
+      "open_times": 1,
+      "float_mv_yi": 72.3,
+      "prob_yizi": 28.3,
+      "prob_up": 38.0,
+      "rank": "重点关注",
+      "evidence": [
+        "连板=3 (一字率28%)",
+        "封单=0.6亿 (一字率12%)"
+      ]
+    },
+    {
+      "ts_code": "603578.SH",
+      "name": "三星新材",
+      "industry": "家电零部",
+      "theme": "",
+      "limit_times": 3,
+      "fd_amount_yi": 0.11,
+      "pct_chg": 10.06,
+      "first_time": "130000",
+      "open_times": 3,
+      "float_mv_yi": 17.8,
+      "prob_yizi": 28.3,
+      "prob_up": 38.0,
+      "rank": "重点关注",
+      "evidence": [
+        "连板=3 (一字率28%)",
+        "封单=0.1亿 (一字率12%)"
+      ]
+    },
+    {
+      "ts_code": "601360.SH",
+      "name": "三六零",
+      "industry": "软件开发",
+      "theme": "乙游概念",
+      "limit_times": 1,
+      "fd_amount_yi": 3.67,
+      "pct_chg": 10.05,
+      "first_time": "93150",
+      "open_times": 0,
+      "float_mv_yi": 613.2,
+      "prob_yizi": 15.3,
+      "prob_up": 27.4,
+      "rank": "观察",
+      "evidence": [
+        "连板=1 (一字率7%)",
+        "封单=3.7亿 (一字率32%)"
+      ]
+    }
+  ],
+  "summary": "T-1 涨停86只，筛出 6 只次日一字候选。因子: 连板数+封单额（回测一字率 7%-32%）。3连板+封单≥1.5亿 = 一字率~35%，可重点排隔夜单；T字板归一字处理。"
+}
